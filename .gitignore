@@ -1,0 +1,21 @@
+# Build output
+target/
+
+# Maven wrapper cache
+.mvn/wrapper/maven-wrapper.jar
+
+# Environment — never commit real credentials
+.env
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+*.class
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Claude Code local config
+.claude/
