@@ -1,7 +1,7 @@
 # Modeling One-to-Many Relationships in Java with MongoDB
 
 Source code companion for the foojay.io tutorial:
-**[Modeling One-to-Many Relationships in Java with MongoDB](https://foojay.io/today/modeling-one-to-many-relationships-in-java-with-mongodb/)**
+**[Modeling One-to-Many Relationships in Java with MongoDB](https://foojay.io/today/modeling-one-to-many-relationships-in-java-with-mongodb)**
 
 ---
 
